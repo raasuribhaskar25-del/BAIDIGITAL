@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#071525">
-<meta name="description" content="BAIDIGITAL Creative Portfolio - AI Business Promotion, Restaurant Advertising, Real Estate Marketing and Political Campaign Videos.">
+<meta name="description" content="BAIDIGITAL - AI Digital Marketing, Business Promotion, Real Estate Advertising, Creative Videos and Digital Campaigns.">
 <title>BAIDIGITAL | Creative Portfolio</title>
 
 <style>
@@ -20,7 +20,6 @@ align-items:center;flex-wrap:wrap;gap:15px;
 position:sticky;top:0;z-index:50;
 border-bottom:1px solid #1d405a
 }
-
 .logo{font-size:25px;font-weight:bold;color:#00d5ff}
 nav{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
 nav a{color:white;text-decoration:none;font-size:14px}
@@ -30,7 +29,6 @@ button{
 cursor:pointer;border:0;border-radius:7px;
 padding:10px 15px;font-weight:bold
 }
-
 .lang{
 background:#19344c;color:white;
 border:1px solid #456078;border-radius:20px
@@ -65,42 +63,28 @@ font-size:30px;margin-bottom:10px
 text-align:center;color:#b9cbd8;
 margin-bottom:30px
 }
-
 .grid{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-gap:12px
+gap:16px
 }
-
 .card{
 background:#10263b;padding:10px;
 border:1px solid #1d405a;
 border-radius:13px;overflow:hidden;
 min-width:0
 }
-
 .card img{
-width:100%;height:230px;object-fit:cover;
-background:#06111e;border-radius:8px;
-display:block;cursor:pointer
+width:100%;height:230px;
+object-fit:cover;background:#06111e;
+border-radius:8px;display:block;cursor:pointer
 }
-
 .card video{
-display:block;
-width:100%;
-height:auto;
-aspect-ratio:9/16;
-max-height:none;
-object-fit:contain;
-background:#000;
-border-radius:8px
+display:block;width:100%;height:auto;
+aspect-ratio:9/16;object-fit:contain;
+background:#000;border-radius:8px
 }
-
-.single-video{
-width:100%;
-max-width:none;
-margin:0
-}
+.single-video{width:100%;max-width:none;margin:0}
 
 h3{
 color:#00d5ff;margin:14px 0 6px;font-size:19px
@@ -113,12 +97,30 @@ background:#00c9ef;color:#061525;
 margin-top:12px;width:100%
 }
 
+.cert-card{
+text-align:center;
+background:linear-gradient(145deg,#10263b,#0b1c30);
+border:1px solid #24516d;
+transition:transform .25s,border-color .25s
+}
+.cert-card:hover{
+transform:translateY(-4px);
+border-color:#00d5ff
+}
+.cert-card img{
+width:100%;height:auto;
+aspect-ratio:1.414/1;
+object-fit:contain;background:#fff;
+padding:5px;border-radius:8px
+}
+.cert-card h3{font-size:17px}
+.cert-card p{min-height:auto}
+
 .about{
 text-align:center;max-width:850px;margin:auto;
 background:#10263b;padding:30px;
 border-radius:13px;color:#d1e2ee;line-height:1.9
 }
-
 footer{
 text-align:center;background:#06111e;
 padding:25px;color:#9eb4c5;font-size:14px
@@ -132,7 +134,8 @@ padding:55px 15px 15px
 }
 .viewer.open{display:flex}
 .viewer img,.viewer video{
-max-width:100%;max-height:90vh;object-fit:contain
+max-width:100%;max-height:90vh;
+width:auto;height:auto;object-fit:contain
 }
 .close{
 position:absolute;right:18px;top:12px;
@@ -147,6 +150,10 @@ section{padding:30px 4%}
 .grid{grid-template-columns:1fr;gap:12px}
 .card{padding:8px}
 .card img{height:220px}
+.cert-card img{
+height:auto;aspect-ratio:1.414/1;
+object-fit:contain
+}
 .heading{font-size:25px}
 }
 </style>
@@ -169,34 +176,92 @@ section{padding:30px 4%}
 <a href="#portfolio" class="hero-btn" data-en="Explore Our Work" data-te="మా పనిని చూడండి">Explore Our Work</a>
 </div>
 
+<!-- REAL ESTATE -->
 <section id="portfolio">
 <h2 class="heading" data-en="Real Estate Packages" data-te="రియల్ ఎస్టేట్ ప్యాకేజీలు">Real Estate Packages</h2>
 <p class="desc" data-en="Professional AI-Created Real Estate Advertising Designs" data-te="ప్రొఫెషనల్ ఏఐ రియల్ ఎస్టేట్ అడ్వర్టైజింగ్ డిజైన్లు">Professional AI-Created Real Estate Advertising Designs</p>
 <div class="grid" id="realEstate"></div>
 </section>
 
+<!-- PROMOTIONAL VIDEOS -->
 <section>
 <h2 class="heading" data-en="Promotional Videos" data-te="ప్రమోషనల్ వీడియోలు">Promotional Videos</h2>
 <p class="desc" data-en="AI Business Promotion, Real Estate, Restaurant and Creative Promotional Video Projects" data-te="ఏఐ బిజినెస్ ప్రమోషన్, రియల్ ఎస్టేట్, రెస్టారెంట్ మరియు క్రియేటివ్ ప్రమోషనల్ వీడియోలు">AI Business Promotion, Real Estate, Restaurant and Creative Promotional Video Projects</p>
 <div class="grid" id="videos"></div>
 </section>
 
+<!-- POLITICAL VIDEOS -->
 <section>
 <h2 class="heading" data-en="Political Campaign Videos" data-te="రాజకీయ ప్రచార వీడియోలు">Political Campaign Videos</h2>
 <p class="desc" data-en="Creative Political Promotional Video Projects" data-te="క్రియేటివ్ రాజకీయ ప్రచార వీడియో ప్రాజెక్టులు">Creative Political Promotional Video Projects</p>
 <div class="grid" id="politicalVideos"></div>
 </section>
 
+<!-- PERSONAL VIDEOS -->
 <section>
 <h2 class="heading" data-en="Personal Videos" data-te="పర్సనల్ వీడియోలు">Personal Videos</h2>
 <p class="desc" data-en="Birthday and Special Occasion Videos" data-te="బర్త్‌డే మరియు ప్రత్యేక సందర్భాల వీడియోలు">Birthday and Special Occasion Videos</p>
 <div class="grid" id="personalVideos"></div>
 </section>
 
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+<h2 class="heading" data-en="Professional Certifications" data-te="ప్రొఫెషనల్ సర్టిఫికెట్లు">Professional Certifications</h2>
+<p class="desc" data-en="Industry Training, Skills & Professional Achievements" data-te="వృత్తిపరమైన శిక్షణ, నైపుణ్యాలు మరియు విజయాలు">Industry Training, Skills & Professional Achievements</p>
+
+<div class="grid">
+
+<div class="card cert-card">
+<img src="./semrush-certificate-preview.png" alt="SEO Essentials with Semrush Certificate" loading="lazy" onclick="openImage(this.src)">
+<h3>SEO Essentials with Semrush</h3>
+<p>Semrush Academy</p>
+</div>
+
+<div class="card cert-card">
+<img src="./social-media-marketing.png" alt="Social Media Marketing Certificate" loading="lazy" onclick="openImage(this.src)">
+<h3>Social Media Marketing Crash Course</h3>
+<p>Semrush Academy | Bhaskar Raasuri</p>
+</div>
+
+<div class="card cert-card">
+<img src="./content-toolkit.png" alt="Content Toolkit Certificate" loading="lazy" onclick="openImage(this.src)">
+<h3>Content Toolkit Crash Course</h3>
+<p>Semrush Academy | Bhaskar Raasuri</p>
+</div>
+
+<div class="card cert-card">
+<img src="./digital-marketing-job.png" alt="Digital Marketing Job Certificate" loading="lazy" onclick="openImage(this.src)">
+<h3>Get a Job in Digital Marketing</h3>
+<p>Semrush Academy | Bhaskar Raasuri</p>
+</div>
+
+<div class="card cert-card">
+<img src="./digital-advertising-campaigns.png" alt="Digital Advertising Certificate" loading="lazy" onclick="openImage(this.src)">
+<h3>Digital Advertising Campaigns</h3>
+<p>Semrush Academy | Bhaskar Raasuri</p>
+</div>
+
+<div class="card cert-card">
+<img src="./ai-powered-marketer.png" alt="AI Powered Marketer Certificate" loading="lazy" onclick="openImage(this.src)">
+<h3>Become an AI-Powered Marketer</h3>
+<p>Semrush Academy | Bhaskar Raasuri</p>
+</div>
+
+<div class="card cert-card">
+<img src="./influencer-marketing.png" alt="Influencer Marketing Certificate" loading="lazy" onclick="openImage(this.src)">
+<h3>Influencer Marketing Campaigns for Beginners</h3>
+<p>Semrush Academy | Bhaskar Raasuri</p>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
 <section>
 <h2 class="heading" data-en="About BAIDIGITAL" data-te="BAIDIGITAL గురించి">About BAIDIGITAL</h2>
 <div class="about">
-<p data-en="At BAIDIGITAL, we create engaging digital designs, restaurant advertisements, real estate advertisements, promotional videos and creative campaign content. Our goal is to help businesses and organizations build a strong digital presence through creative and effective digital solutions." data-te="BAIDIGITALలో మేము ఆకట్టుకునే డిజిటల్ డిజైన్లు, రెస్టారెంట్ ప్రకటనలు, రియల్ ఎస్టేట్ ప్రకటనలు, ప్రమోషనల్ వీడియోలు మరియు క్రియేటివ్ క్యాంపెయిన్ కంటెంట్ రూపొందిస్తాము. వ్యాపారాలు మరియు సంస్థలకు బలమైన డిజిటల్ గుర్తింపును నిర్మించడంలో సహాయపడటం మా లక్ష్యం.">At BAIDIGITAL, we create engaging digital designs, restaurant advertisements, real estate advertisements, promotional videos and creative campaign content.</p>
+<p data-en="At BAIDIGITAL, we create engaging digital designs, restaurant advertisements, real estate advertisements, promotional videos and creative campaign content. Our goal is to help businesses and organizations build a strong digital presence through creative and effective digital solutions."
+data-te="BAIDIGITALలో మేము ఆకట్టుకునే డిజిటల్ డిజైన్లు, రెస్టారెంట్ ప్రకటనలు, రియల్ ఎస్టేట్ ప్రకటనలు, ప్రమోషనల్ వీడియోలు మరియు క్రియేటివ్ క్యాంపెయిన్ కంటెంట్ రూపొందిస్తాము. వ్యాపారాలు మరియు సంస్థలకు బలమైన డిజిటల్ గుర్తింపును నిర్మించడంలో సహాయపడటం మా లక్ష్యం.">At BAIDIGITAL, we create engaging digital designs, restaurant advertisements, real estate advertisements, promotional videos and creative campaign content. Our goal is to help businesses and organizations build a strong digital presence through creative and effective digital solutions.</p>
 </div>
 </section>
 
@@ -205,6 +270,7 @@ section{padding:30px 4%}
 <div data-en="Creative Digital Solutions" data-te="క్రియేటివ్ డిజిటల్ సొల్యూషన్స్">Creative Digital Solutions</div>
 </footer>
 
+<!-- IMAGE AND VIDEO VIEWER -->
 <div class="viewer" id="viewer" onclick="closeViewer(event)">
 <button class="close" onclick="closeViewer(event)">×</button>
 <img id="bigImage" style="display:none" alt="Full Size Image">
@@ -272,8 +338,8 @@ container.innerHTML += `
 }
 
 videoFiles.forEach((file,i)=>{
-const title = "Real Estate Video " + (i+1);
-const src = "./" + file;
+const title="Real Estate Video "+(i+1);
+const src="./"+file;
 addVideo(videosEl,src,title,"రియల్ ఎస్టేట్ వీడియో "+(i+1),"Real estate promotional video by BAIDIGITAL.","BAIDIGITAL రూపొందించిన రియల్ ఎస్టేట్ ప్రమోషనల్ వీడియో.");
 });
 
@@ -297,9 +363,9 @@ addVideo(personalVideosEl,item.url,item.title,item.telugu,item.description,item.
 });
 
 function language(lang){
-document.documentElement.lang = lang;
+document.documentElement.lang=lang;
 document.querySelectorAll("[data-en][data-te]").forEach(el=>{
-el.textContent = el.getAttribute("data-"+lang);
+el.textContent=el.getAttribute("data-"+lang);
 });
 document.getElementById("teBtn").classList.toggle("active",lang==="te");
 document.getElementById("enBtn").classList.toggle("active",lang==="en");
@@ -310,25 +376,25 @@ function openImage(src){
 bigVideo.pause();
 bigVideo.removeAttribute("src");
 bigVideo.load();
-bigImage.src = src;
-bigImage.style.display = "block";
-bigVideo.style.display = "none";
+bigVideo.style.display="none";
+bigImage.src=src;
+bigImage.style.display="block";
 viewer.classList.add("open");
 }
 
 function openVideo(src){
 bigImage.removeAttribute("src");
-bigImage.style.display = "none";
+bigImage.style.display="none";
 bigVideo.pause();
-bigVideo.src = src;
-bigVideo.style.display = "block";
+bigVideo.src=src;
+bigVideo.style.display="block";
 viewer.classList.add("open");
 bigVideo.load();
 bigVideo.play().catch(()=>{});
 }
 
 function closeViewer(e){
-if(e.target !== viewer && !e.target.classList.contains("close")) return;
+if(e.target!==viewer && !e.target.classList.contains("close"))return;
 bigVideo.pause();
 bigVideo.removeAttribute("src");
 bigVideo.load();
@@ -342,69 +408,21 @@ closeViewer({target:viewer});
 }
 });
 
-let saved = "en";
-try{saved = localStorage.getItem("baiLanguage") || "en"}catch(e){}
+let saved="en";
+try{saved=localStorage.getItem("baiLanguage")||"en"}catch(e){}
 language(saved);
 
 document.querySelectorAll("video").forEach(video=>{
 video.addEventListener("error",()=>{
-if(video.dataset.errorShown) return;
-video.dataset.errorShown = "true";
-const message = document.createElement("p");
-message.style.color = "#ff8b8b";
-message.textContent = "Video could not be loaded. Please check the video URL.";
+if(video.dataset.errorShown)return;
+video.dataset.errorShown="true";
+const message=document.createElement("p");
+message.style.color="#ff8b8b";
+message.textContent="Video could not be loaded. Please check the video URL.";
 video.insertAdjacentElement("afterend",message);
 });
 });
 </script>
- 
-<!-- CERTIFICATIONS -->
-<section id="certifications">
-<h2 class="heading">Professional Certifications</h2>
-<p class="desc">Industry Training, Skills & Professional Achievements</p>
 
-<div class="grid">
-
-<div class="card">
-<img src="./semrush-certificate-preview.png" alt="SEO Essentials Certificate" style="height:auto;object-fit:contain" onclick="openImage(this.src)">
-<h3>SEO Essentials with Semrush</h3>
-<p>Semrush Academy</p>
-</div>
-
-<div class="card">
-<h3>Social Media Marketing Crash Course</h3>
-<p>Semrush Academy | Bhaskar Raasuri</p>
-<a class="view" style="display:block;text-align:center;text-decoration:none" href="./social-media-marketing.pdf" target="_blank">View Certificate</a>
-</div>
-
-<div class="card">
-<h3>Content Toolkit Crash Course</h3>
-<p>Semrush Academy | Bhaskar Raasuri</p>
-<a class="view" style="display:block;text-align:center;text-decoration:none" href="./content-toolkit.pdf" target="_blank">View Certificate</a>
-</div>
-<div class="card">
-<h3>Get a Job in Digital Marketing</h3>
-<p>Semrush Academy | Bhaskar Raasuri</p>
-<a class="view" style="display:block;text-align:center;text-decoration:none" href="./digital-marketing-job.pdf" target="_blank">View Certificate</a>
-</div>
-<div class="card">
-<h3>Digital Advertising Campaigns</h3>
-<p>Semrush Academy | Bhaskar Raasuri</p>
-<a class="view" style="display:block;text-align:center;text-decoration:none" href="./digital-advertising.pdf" target="_blank">View Certificate</a>
-</div>
-<div class="card">
-<h3>Become an AI-Powered Marketer</h3>
-<p>Semrush Academy | Bhaskar Raasuri</p>
-<a class="view" style="display:block;text-align:center;text-decoration:none" href="./ai-powered-marketer.pdf" target="_blank">View Certificate</a>
-</div>
-<div class="card">
-<h3>Influencer Marketing Campaigns for Beginners</h3>
-<p>Semrush Academy | Bhaskar Raasuri</p>
-<a class="view" style="display:block;text-align:center;text-decoration:none" href="./influencer-marketing.pdf" target="_blank">View Certificate</a>
-</div>
-</div>
-</section>
-</body>
-</html>
 </body>
 </html>
