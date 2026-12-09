@@ -96,6 +96,7 @@ color:#c1d0dc;font-size:14px;min-height:45px
 background:#00c9ef;color:#061525;
 margin-top:12px;width:100%
 }
+.view:hover,.hero-btn:hover{background:#fff}
 
 .cert-card{
 text-align:center;
@@ -186,7 +187,7 @@ object-fit:contain
 <!-- PROMOTIONAL VIDEOS -->
 <section>
 <h2 class="heading" data-en="Promotional Videos" data-te="ప్రమోషనల్ వీడియోలు">Promotional Videos</h2>
-<p class="desc" data-en="AI Business Promotion, Real Estate, Restaurant and Creative Promotional Video Projects" data-te="ఏఐ బిజినెస్ ప్రమోషన్, రియల్ ఎస్టేట్, రెస్టారెంట్ మరియు క్రియేటివ్ ప్రమోషనల్ వీడియోలు">AI Business Promotion, Real Estate, Restaurant and Creative Promotional Video Projects</p>
+<p class="desc" data-en="AI Business Promotion, Real Estate, Restaurant and Creative Promotional Video Projects" data-te="ఏఐ బిజినెస్ ప్రమోషన్, రియల్ ఎస్టేట్, రెస్టారెంట్ మరియు క్రియేటివ్ ప్రమోషనల్ వీడియో ప్రాజెక్టులు">AI Business Promotion, Real Estate, Restaurant and Creative Promotional Video Projects</p>
 <div class="grid" id="videos"></div>
 </section>
 
@@ -302,6 +303,16 @@ const newPromotionalVideos = [
 "https://res.cloudinary.com/am7iqqns/video/upload/v1796670236/VID_20261208_002744.mp4"
 ];
 
+/* NEW SIX VIDEOS */
+const latestVideos = [
+"https://res.cloudinary.com/am7iqqns/video/upload/v1796810222/VID_20261209_131015.mp4",
+"https://res.cloudinary.com/am7iqqns/video/upload/v1796810234/VID_20261208_214354.mp4",
+"https://res.cloudinary.com/am7iqqns/video/upload/v1796810236/VID_20261209_131314.mp4",
+"https://res.cloudinary.com/am7iqqns/video/upload/v1796810244/VID_20261208_210506.mp4",
+"https://res.cloudinary.com/am7iqqns/video/upload/v1796810246/gemini_generated_video_c9a0d24b.mp4",
+"https://res.cloudinary.com/am7iqqns/video/upload/v1796810258/gemini_generated_video_ddc87236.mp4"
+];
+
 const politicalVideos = [
 {title:"Political Campaign Video",telugu:"కొత్త రాజకీయ ప్రచార వీడియో",url:"https://res.cloudinary.com/am7iqqns/video/upload/v1795435696/VID-20261123-WA0132.mp4"},
 {title:"Political Campaign Video",telugu:"పాత రాజకీయ ప్రచార వీడియో",url:"https://res.cloudinary.com/am7iqqns/video/upload/v1795106439/VN20261108_195120.mp4"}
@@ -319,7 +330,7 @@ const bigVideo = document.getElementById("bigVideo");
 realEstatePackages.forEach(item=>{
 realEstateEl.innerHTML += `
 <div class="card">
-<img src="${item.image}" alt="${item.title}" loading="lazy" onclick="openImage('${item.image}')">
+<img src="${item.image}" alt="${item.title}" loading="lazy" onclick="openImage(this.src)">
 <h3 data-en="${item.title}" data-te="${item.telugu}">${item.title}</h3>
 <p data-en="AI-created demo design by BAIDIGITAL." data-te="BAIDIGITAL రూపొందించిన ఏఐ డెమో డిజైన్.">AI-created demo design by BAIDIGITAL.</p>
 </div>`;
@@ -337,22 +348,32 @@ container.innerHTML += `
 </div>`;
 }
 
+/* EXISTING REAL ESTATE VIDEOS */
 videoFiles.forEach((file,i)=>{
 const title="Real Estate Video "+(i+1);
 const src="./"+file;
 addVideo(videosEl,src,title,"రియల్ ఎస్టేట్ వీడియో "+(i+1),"Real estate promotional video by BAIDIGITAL.","BAIDIGITAL రూపొందించిన రియల్ ఎస్టేట్ ప్రమోషనల్ వీడియో.");
 });
 
+/* EXISTING RESTAURANT VIDEO */
 addVideo(videosEl,restaurantVideo,"Restaurant Promotional Video","రెస్టారెంట్ ప్రమోషనల్ వీడియో","Creative restaurant advertising video by BAIDIGITAL.","BAIDIGITAL రూపొందించిన రెస్టారెంట్ ప్రకటన వీడియో.");
 
+/* EXISTING FIVE PROMOTIONAL VIDEOS */
 newPromotionalVideos.forEach((url,i)=>{
 addVideo(videosEl,url,"AI Promotional Video "+(i+1),"ఏఐ ప్రమోషనల్ వీడియో "+(i+1),"Creative AI promotional video by BAIDIGITAL.","BAIDIGITAL రూపొందించిన ఏఐ ప్రమోషనల్ వీడియో.");
 });
 
+/* NEW SIX VIDEOS */
+latestVideos.forEach((url,i)=>{
+addVideo(videosEl,url,"Creative Video Project "+(i+1),"క్రియేటివ్ వీడియో ప్రాజెక్ట్ "+(i+1),"Creative video production by BAIDIGITAL.","BAIDIGITAL రూపొందించిన క్రియేటివ్ వీడియో.");
+});
+
+/* POLITICAL VIDEOS */
 politicalVideos.forEach(item=>{
 addVideo(politicalVideosEl,item.url,item.title,item.telugu,"AI-powered political promotional video by BAIDIGITAL.","BAIDIGITAL రూపొందించిన ఏఐ రాజకీయ ప్రచార వీడియో.");
 });
 
+/* PERSONAL VIDEOS */
 const personalItems = [
 {url:birthdayVideo,title:"AI Cinematic Birthday Video",telugu:"ఏఐ సినిమాటిక్ బర్త్‌డే వీడియో",description:"Creative birthday video production by BAIDIGITAL.",descriptionTe:"BAIDIGITAL రూపొందించిన క్రియేటివ్ బర్త్‌డే వీడియో."},
 {url:personalMassVideo,title:"Personal AI Mass Cinematic Video",telugu:"పర్సనల్ ఏఐ మాస్ సినిమాటిక్ వీడియో",description:"AI-powered cinematic video creation by BAIDIGITAL.",descriptionTe:"BAIDIGITAL రూపొందించిన ఏఐ సినిమాటిక్ వీడియో."}
@@ -362,6 +383,7 @@ personalItems.forEach(item=>{
 addVideo(personalVideosEl,item.url,item.title,item.telugu,item.description,item.descriptionTe);
 });
 
+/* LANGUAGE SWITCH */
 function language(lang){
 document.documentElement.lang=lang;
 document.querySelectorAll("[data-en][data-te]").forEach(el=>{
@@ -372,6 +394,7 @@ document.getElementById("enBtn").classList.toggle("active",lang==="en");
 try{localStorage.setItem("baiLanguage",lang)}catch(e){}
 }
 
+/* IMAGE VIEWER */
 function openImage(src){
 bigVideo.pause();
 bigVideo.removeAttribute("src");
@@ -382,6 +405,7 @@ bigImage.style.display="block";
 viewer.classList.add("open");
 }
 
+/* VIDEO FULL SCREEN VIEWER */
 function openVideo(src){
 bigImage.removeAttribute("src");
 bigImage.style.display="none";
@@ -393,6 +417,7 @@ bigVideo.load();
 bigVideo.play().catch(()=>{});
 }
 
+/* CLOSE VIEWER */
 function closeViewer(e){
 if(e.target!==viewer && !e.target.classList.contains("close"))return;
 bigVideo.pause();
@@ -408,10 +433,12 @@ closeViewer({target:viewer});
 }
 });
 
+/* SAVE LANGUAGE */
 let saved="en";
 try{saved=localStorage.getItem("baiLanguage")||"en"}catch(e){}
 language(saved);
 
+/* VIDEO ERROR HANDLING */
 document.querySelectorAll("video").forEach(video=>{
 video.addEventListener("error",()=>{
 if(video.dataset.errorShown)return;
