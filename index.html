@@ -603,7 +603,157 @@
   cursor: pointer;
   margin-right: 10px;
 } 
-  
+ /* BAIDIGITAL PREMIUM 3D UPGRADE */
+
+body {
+  background:
+    radial-gradient(ellipse at 15% 15%, rgba(0,212,255,.12), transparent 35%),
+    radial-gradient(ellipse at 85% 35%, rgba(121,40,202,.13), transparent 35%),
+    #030712;
+  perspective: 1200px;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-top: 55px;
+  padding-bottom: 35px;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(55px);
+  pointer-events: none;
+  animation: baGlow 7s ease-in-out infinite alternate;
+}
+
+.hero::before {
+  width: 190px;
+  height: 190px;
+  background: rgba(0,212,255,.22);
+  top: 10%;
+  left: -80px;
+}
+
+.hero::after {
+  width: 180px;
+  height: 180px;
+  background: rgba(121,40,202,.25);
+  right: -70px;
+  bottom: 5%;
+  animation-delay: 2s;
+}
+
+@keyframes baGlow {
+  from { transform: translate3d(0,0,0) scale(1); }
+  to { transform: translate3d(15px,-12px,0) scale(1.2); }
+}
+
+.hero h1 {
+  text-shadow: 0 0 28px rgba(0,212,255,.22);
+  animation: baFadeUp 1s ease both;
+}
+
+.hero-tag {
+  box-shadow: 0 0 22px rgba(0,212,255,.18);
+}
+
+.video-frame {
+  transform: perspective(1000px) rotateX(3deg);
+  transition: transform .4s ease, box-shadow .4s ease;
+  box-shadow: 0 20px 45px rgba(0,212,255,.22),
+              0 0 35px rgba(121,40,202,.18);
+}
+
+.video-frame:hover {
+  transform: perspective(1000px) rotateX(0deg) translateY(-6px);
+  box-shadow: 0 25px 55px rgba(0,212,255,.3);
+}
+
+.pricing-card,
+.brochure-item,
+.timeline-card {
+  transform-style: preserve-3d;
+  transition: transform .35s ease, box-shadow .35s ease,
+              border-color .35s ease;
+}
+
+.pricing-card:hover {
+  transform: perspective(900px) rotateX(3deg) rotateY(-2deg) translateY(-7px);
+  box-shadow: 0 20px 40px rgba(0,212,255,.13);
+  border-color: var(--primary);
+}
+
+.brochure-section,
+.founder-card,
+.form-box {
+  box-shadow: 0 15px 40px rgba(0,0,0,.25),
+              0 0 20px rgba(0,212,255,.07);
+}
+
+.brochure-item:hover,
+.timeline-card:hover {
+  transform: translateY(-4px) scale(1.01);
+  border-color: var(--primary);
+}
+
+.header-logo {
+  box-shadow: 0 0 18px rgba(0,212,255,.3);
+}
+
+.brand-title {
+  filter: drop-shadow(0 0 8px rgba(0,212,255,.25));
+}
+
+.social-btn {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.social-btn:hover {
+  transform: translateY(-5px) scale(1.08);
+  box-shadow: 0 0 20px rgba(0,212,255,.2);
+}
+
+.plan-btn,
+.form-submit-btn,
+.print-btn {
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.plan-btn:hover,
+.form-submit-btn:hover,
+.print-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(0,212,255,.2);
+}
+
+@keyframes baFadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 35px;
+  }
+
+  .pricing-card:hover,
+  .video-frame:hover {
+    transform: none;
+  }
+} 
   </style>
  <script type="application/ld+json">
 {
