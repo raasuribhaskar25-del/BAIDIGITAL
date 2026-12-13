@@ -157,6 +157,186 @@ object-fit:contain
 }
 .heading{font-size:25px}
 }
+ /* =================================
+   BAIDIGITAL PREMIUM 3D PORTFOLIO
+================================= */
+
+body {
+  background:
+    radial-gradient(ellipse at 10% 10%, rgba(0,212,255,.13), transparent 35%),
+    radial-gradient(ellipse at 90% 30%, rgba(121,40,202,.16), transparent 35%),
+    #030712;
+  perspective: 1200px;
+}
+
+header {
+  background: rgba(7,21,37,.88);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(0,212,255,.3);
+  box-shadow: 0 8px 30px rgba(0,0,0,.25);
+}
+
+.logo {
+  text-shadow: 0 0 18px rgba(0,212,255,.65);
+  letter-spacing: 1px;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(0,212,255,.2), transparent 35%),
+    radial-gradient(circle at 80% 80%, rgba(121,40,202,.25), transparent 35%),
+    linear-gradient(135deg,#071525,#101b3d,#073b53);
+  padding: 100px 15px;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  filter: blur(65px);
+  animation: portfolioGlow 7s ease-in-out infinite alternate;
+}
+
+.hero::before {
+  background: rgba(0,212,255,.3);
+  top: 5%;
+  left: -70px;
+}
+
+.hero::after {
+  background: rgba(121,40,202,.3);
+  right: -70px;
+  bottom: 5%;
+  animation-delay: 2s;
+}
+
+.hero h1 {
+  text-shadow: 0 0 28px rgba(0,212,255,.4);
+  animation: portfolioFade 1s ease both;
+}
+
+.hero p {
+  animation: portfolioFade 1.3s ease both;
+}
+
+.hero-btn {
+  box-shadow: 0 0 22px rgba(0,212,255,.35);
+  transition: .3s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-5px) scale(1.04);
+  box-shadow: 0 0 35px rgba(0,212,255,.65);
+}
+
+.heading {
+  text-shadow: 0 0 18px rgba(0,212,255,.25);
+}
+
+.card {
+  position: relative;
+  background: linear-gradient(145deg,rgba(16,38,59,.96),rgba(7,21,37,.98));
+  border: 1px solid rgba(0,212,255,.18);
+  border-radius: 17px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.25);
+  transform-style: preserve-3d;
+  transition: transform .4s ease, box-shadow .4s ease, border-color .4s ease;
+}
+
+.card:hover {
+  transform: perspective(1000px) rotateX(3deg) rotateY(-2deg) translateY(-7px);
+  border-color: rgba(0,212,255,.8);
+  box-shadow:
+    0 22px 40px rgba(0,0,0,.35),
+    0 0 25px rgba(0,212,255,.17);
+}
+
+.card img,
+.card video {
+  transition: transform .4s ease, filter .4s ease;
+}
+
+.card:hover img,
+.card:hover video {
+  filter: brightness(1.08);
+}
+
+.card h3 {
+  text-shadow: 0 0 12px rgba(0,212,255,.2);
+}
+
+.view {
+  border: 1px solid rgba(0,212,255,.4);
+  box-shadow: 0 5px 16px rgba(0,212,255,.12);
+  transition: .3s ease;
+}
+
+.view:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0,212,255,.35);
+}
+
+.cert-card {
+  background: linear-gradient(145deg,#142d49,#08182b);
+  border-color: rgba(121,40,202,.45);
+}
+
+.cert-card:hover {
+  transform: perspective(900px) rotateX(3deg) rotateY(-3deg) translateY(-8px);
+  box-shadow: 0 20px 38px rgba(121,40,202,.2);
+}
+
+.about {
+  background: linear-gradient(145deg,#142d49,#08182b);
+  border: 1px solid rgba(0,212,255,.2);
+  box-shadow: 0 15px 40px rgba(0,0,0,.3);
+}
+
+footer {
+  border-top: 1px solid rgba(0,212,255,.2);
+  background: #030712;
+}
+
+.viewer {
+  backdrop-filter: blur(12px);
+}
+
+.close {
+  box-shadow: 0 0 18px rgba(0,212,255,.4);
+}
+
+@keyframes portfolioGlow {
+  from { transform: translate(0,0) scale(1); }
+  to { transform: translate(15px,-15px) scale(1.2); }
+}
+
+@keyframes portfolioFade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:600px) {
+  .hero { padding: 70px 15px; }
+
+  .card:hover,
+  .cert-card:hover {
+    transform: none;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
 </style>
 </head>
 
