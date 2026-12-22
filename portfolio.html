@@ -111,6 +111,14 @@ section{padding:30px 4%}
 @media(prefers-reduced-motion:reduce){
 *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+ .analytics-card img{
+  filter: brightness(1.15) contrast(1.08);
+  transition: filter .3s ease;
+}
+
+.analytics-card:hover img{
+  filter: brightness(1.22) contrast(1.1);
+}
 </style>
 </head>
 <body>
